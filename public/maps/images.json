@@ -1495,6 +1495,19 @@
     }
   },
   {
+    "key": "jm_hogwarts",
+    "source": "jm_hogwarts.png",
+    "source_bytes": 2784028,
+    "outputs": {
+      "cards": {
+        "path": "/maps/cards/jm_hogwarts.avif",
+        "bytes": 52129,
+        "width": 960,
+        "quality": 78
+      }
+    }
+  },
+  {
     "key": "jm_janet",
     "source": "jm_janet.png",
     "source_bytes": 4427956,
@@ -3972,6 +3985,19 @@
       "cards": {
         "path": "/maps/cards/mp_rotate.avif",
         "bytes": 7017,
+        "width": 960,
+        "quality": 78
+      }
+    }
+  },
+  {
+    "key": "mp_schedule",
+    "source": "mp_schedule.png",
+    "source_bytes": 3608384,
+    "outputs": {
+      "cards": {
+        "path": "/maps/cards/mp_schedule.avif",
+        "bytes": 98370,
         "width": 960,
         "quality": 78
       }
